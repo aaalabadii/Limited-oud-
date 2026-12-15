@@ -1,0 +1,232 @@
+{
+  "perfume-abq": {
+    "name": "عطر العبق",
+    "size": "100ML",
+    "price": 200.0
+  },
+  "perfume-areej": {
+    "name": "عطر الأريج",
+    "size": "100ML",
+    "price": 250.0
+  },
+  "perfume-fouh": {
+    "name": "عطر الفوح",
+    "size": "100ML",
+    "price": 200.0
+  },
+  "perfume-abeer": {
+    "name": "عطر العبير",
+    "size": "100ML",
+    "price": 200.0
+  },
+  "perfume-shatha": {
+    "name": "عطر الشذا",
+    "size": "100ML",
+    "price": 200.0
+  },
+  "musk-althahab": {
+    "name": "مسك الذهب",
+    "size": "ربع تولة",
+    "price": 120.0
+  },
+  "misk-alsabah": {
+    "name": "مسك الصباح",
+    "size": "ربع تولة",
+    "price": 120.0
+  },
+  "misk-almasaa": {
+    "name": "مسك المساء",
+    "size": "ربع تولة",
+    "price": 120.0
+  },
+  "dohn-oud-laosi": {
+    "name": "دهن عود لاوسي",
+    "size": "ربع تولة",
+    "price": 130.0
+  },
+  "dohn-oud-trad-taylandi": {
+    "name": "دهن عود تراد التايلندي - استخدام يومي",
+    "size": "ربع تولة",
+    "price": 160.0
+  },
+  "dohn-oud-hindi-qadim": {
+    "name": "دهن عود هندي قديم",
+    "size": "ربع تولة",
+    "price": 450.0
+  },
+  "dohn-oud-kambodi": {
+    "name": "دهن عود كمبودي",
+    "size": "ربع تولة",
+    "price": 350.0
+  },
+  "dohn-oud-trad-alnokhba": {
+    "name": "دهن عود تراد النخبة",
+    "size": "ربع تولة",
+    "price": 375.0
+  },
+  "dohn-ambar-alhoot-misk-alghazal": {
+    "name": "دهن عود عمبر الحوت ومسك الغزال الأسود الطبيعي",
+    "size": "ربع تولة",
+    "price": 700.0
+  },
+  "dohn-oud-bormi": {
+    "name": "دهن عود بورمي",
+    "size": "ربع تولة",
+    "price": 350.0
+  },
+  "dohn-oud-silani": {
+    "name": "دهن عود سيلاني",
+    "size": "ربع تولة",
+    "price": 1500.0
+  },
+  "oud-mutayyab": {
+    "name": "عود مطيب",
+    "size": "36 غرام",
+    "price": 600.0
+  },
+  "oud-malaki": {
+    "name": "عود ملكي",
+    "size": "36 غرام",
+    "price": 500.0
+  },
+  "oud-amber": {
+    "name": "عود بالعنبر",
+    "size": "36 غرام",
+    "price": 300.0
+  },
+  "oud-hindi-siofi-super": {
+    "name": "عود هندي سيوفي سوبر",
+    "size": "تولة",
+    "price": 120.0
+  },
+  "oud-hindi-char-double-super": {
+    "name": "عود هندي تشار دبل سوبر",
+    "size": "تولة",
+    "price": 250.0
+  },
+  "oud-hindi-mori-super": {
+    "name": "عود هندي موري سوبر",
+    "size": "تولة",
+    "price": 130.0
+  },
+  "hindi-bebe-mori": {
+    "name": "هندي بيبي موري",
+    "size": "تولة",
+    "price": 150.0
+  },
+  "hindi-siofi-vip": {
+    "name": "هندي سيوفي VIP",
+    "size": "تولة",
+    "price": 280.0
+  },
+  "hindi-hobat-alolo-alaswad": {
+    "name": "هندي حبات اللولو الأسود",
+    "size": "تولة",
+    "price": 280.0
+  },
+  "char-hindi-mizoram-vvip": {
+    "name": "تشار هندي ميزورام VVIP",
+    "size": "تولة",
+    "price": 550.0
+  },
+  "hindi-char-vvip": {
+    "name": "هندي تشار VVIP",
+    "size": "تولة",
+    "price": 400.0
+  },
+  "hindi-jumbo-mori-vvip": {
+    "name": "هندي جامبو موري VVIP",
+    "size": "تولة",
+    "price": 400.0
+  },
+  "hindi-siofi-vvip": {
+    "name": "هندي سيوفي VVIP",
+    "size": "تولة",
+    "price": 300.0
+  },
+  "hindi-siofi-farz-alnokhba": {
+    "name": "هندي سيوفي فرز للنخبة",
+    "size": "متاح",
+    "price": 1000.0
+  },
+  "trad-taylandi-triple-super": {
+    "name": "تراد تايلندي تربل سوبر",
+    "size": "تولة",
+    "price": 300.0
+  },
+  "thai-oud-capsules": {
+    "name": "كبسولات العود التايلندي",
+    "size": "تولة",
+    "price": 150.0
+  },
+  "char-vietnami-daily": {
+    "name": "تشار فيتنامي - استخدام يومي",
+    "size": "تولة",
+    "price": 200.0
+  },
+  "char-vietnami-double-super": {
+    "name": "تشار فيتنامي دبل سوبر",
+    "size": "تولة",
+    "price": 230.0
+  },
+  "char-vietnami-altamayoz": {
+    "name": "تشار فيتنامي التميز",
+    "size": "تولة",
+    "price": 300.0
+  },
+  "oud-vietnami-zawaya-double-super": {
+    "name": "عود فيتنامي زوايا دبل سوبر",
+    "size": "تولة",
+    "price": 250.0
+  },
+  "oud-vietnami-alshoyoukh": {
+    "name": "عود فيتنامي الشيوخ",
+    "size": "تولة",
+    "price": 300.0
+  },
+  "oud-vietnami-royal": {
+    "name": "عود فيتنامي رويال",
+    "size": "تولة",
+    "price": 450.0
+  },
+  "oud-kambodi-ahmar": {
+    "name": "العود الكمبودي الأحمر",
+    "size": "تولة",
+    "price": 250.0
+  },
+  "kambodi-red-triple-super": {
+    "name": "الكمبودي الأحمر تربل سوبر",
+    "size": "تولة",
+    "price": 350.0
+  },
+  "oud-kambodi-alzaman-aljamil": {
+    "name": "عود كمبودي الزمن الجميل",
+    "size": "تولة",
+    "price": 600.0
+  },
+  "kalimantan-bontiank-super": {
+    "name": "كلمنتان بونتيانك سوبر",
+    "size": "تولة",
+    "price": 150.0
+  },
+  "kalimantan-bontiank-double-super": {
+    "name": "كلمنتان بونتيانك دبل سوبر",
+    "size": "تولة",
+    "price": 350.0
+  },
+  "kalimantan-bontiank-farz-alnokhba": {
+    "name": "كلمنتان بونتيانك فرز للنخبة",
+    "size": "5 تولات",
+    "price": 1500.0
+  },
+  "oud-silani-qadim": {
+    "name": "عود سيلاني قديم",
+    "size": "5 تولات",
+    "price": 2000.0
+  },
+  "event-stand": {
+    "name": "ستاند المناسبات",
+    "size": "25 شخص",
+    "price": 1600.0
+  }
+}
