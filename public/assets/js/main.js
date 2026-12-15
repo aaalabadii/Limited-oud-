@@ -384,6 +384,11 @@
       .then(function (res) { return res.json(); })
       .then(function (data) {
         // إذا أرجع الخادم رابط بوابة دفع (بعد ربط نظام الدفع)، حوّل المستخدم إليه
+        if (data && data.error) {
+          if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = "تأكيد الطلب"; }
+          showToast(data.error);
+          return;
+        }
         var payUrl = data.checkout_url || data.payment_url;
         if (payUrl) { window.location.href = payUrl; return; }
         onSuccess();
@@ -428,7 +433,7 @@
      إضافة: توفّر/أسعار فرع الكويت 🇰🇼 (إضافية بالكامل — لا تُعدّل أي منطق
      أو دالة موجودة أعلاه، فقط تُضيف تصفية وعرض سعر إضافي فوق نفس نظام
      اختيار الدولة الحالي عبر getCountry()) */
-  var KW_PRICES = {
+  var KW_PRICES = window.LO_KW || {
     "oud-vietnami-zawaya-double-super": 10,
     "char-vietnami-double-super": 15,
     "trad-taylandi-triple-super": 25,
@@ -465,7 +470,7 @@
           var kwVal = KW_PRICES[slug];
           card.dataset.price = String(kwVal);
           if (priceEl) priceEl.innerHTML = kwMoney(kwVal) + " <small>ابتداءً من</small>";
-          if (addBtn) addBtn.dataset.price = String(kwVal);
+          if (addBtn) addBtn.dataset.price = addBtn.dataset.priceKw || String(kwVal);
         } else {
           card.classList.add("lo-kw-hidden");
         }
@@ -517,8 +522,14 @@
 
     if (code === "KW" && KW_PRICES.hasOwnProperty(slug)) {
       var kwVal = KW_PRICES[slug];
-      sizeOptions.forEach(function (opt) { opt.dataset.price = String(kwVal); });
-      if (priceDisplay) priceDisplay.textContent = kwMoney(kwVal);
+      var perSize = Array.prototype.some.call(sizeOptions, function (o) { return o.hasAttribute("data-price-kw"); });
+      sizeOptions.forEach(function (opt) {
+        if (perSize && !opt.dataset.priceKw) { opt.style.display = "none"; opt.classList.remove("active"); return; }
+        opt.dataset.price = perSize ? opt.dataset.priceKw : String(kwVal);
+      });
+      var actKw = root.querySelector(".size-opt.active");
+      if (!actKw) { actKw = Array.prototype.find.call(sizeOptions, function (o) { return o.style.display !== "none"; }); if (actKw) actKw.classList.add("active"); }
+      if (priceDisplay) priceDisplay.textContent = kwMoney(actKw ? parseFloat(actKw.dataset.price) : kwVal);
     } else {
       sizeOptions.forEach(function (opt) { opt.dataset.price = opt.dataset.qaPrice; });
       var activeOpt = root.querySelector(".size-opt.active") || sizeOptions[0];
@@ -672,4 +683,21 @@
     var sel = document.getElementById("checkout-country");
     if (sel) sel.addEventListener("change", function () { setTimeout(applyCountryShipNote, 0); });
   })();
+
+  /* إضافة: الرجوع من صفحة الدفع (ماي فاتورة) */
+  document.addEventListener("DOMContentLoaded", function () {
+    var q = new URLSearchParams(location.search);
+    var st = q.get("status");
+    var form = document.getElementById("checkout-form");
+    if (!st || !form) return;
+    if (st === "success") {
+      localStorage.removeItem(CART_KEY);
+      updateCartCount();
+      form.style.display = "none";
+      var ok = document.getElementById("order-success");
+      if (ok) ok.style.display = "block";
+    } else {
+      showToast("ما تمت عملية الدفع، جرّب مرة ثانية أو تواصل معنا");
+    }
+  });
 })();

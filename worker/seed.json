@@ -1,0 +1,1149 @@
+{
+ "categories": {
+  "all": "الكل",
+  "perfume": "عطور",
+  "musk": "مسك",
+  "oilbrand": "أدهان عود",
+  "oud": "بخور وعود خام",
+  "gift": "مجموعات وهدايا"
+ },
+ "products": [
+  {
+   "slug": "perfume-abq",
+   "name": "عطر العبق",
+   "name_en": "Al Abq",
+   "cat": "perfume",
+   "image": "/assets/img/products/perfume-abq.jpg",
+   "sizes": [
+    {
+     "label": "100ML",
+     "qa": 200.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 0
+  },
+  {
+   "slug": "perfume-areej",
+   "name": "عطر الأريج",
+   "name_en": "Al Areej",
+   "cat": "perfume",
+   "image": "/assets/img/products/perfume-areej.jpg",
+   "sizes": [
+    {
+     "label": "100ML",
+     "qa": 250.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 1
+  },
+  {
+   "slug": "perfume-fouh",
+   "name": "عطر الفوح",
+   "name_en": "Al Fouh",
+   "cat": "perfume",
+   "image": "/assets/img/products/perfume-fouh.jpg",
+   "sizes": [
+    {
+     "label": "100ML",
+     "qa": 200.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 2
+  },
+  {
+   "slug": "perfume-abeer",
+   "name": "عطر العبير",
+   "name_en": "Al Abeer",
+   "cat": "perfume",
+   "image": "/assets/img/products/perfume-abeer.jpg",
+   "sizes": [
+    {
+     "label": "100ML",
+     "qa": 200.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 3
+  },
+  {
+   "slug": "perfume-shatha",
+   "name": "عطر الشذا",
+   "name_en": "Al Shatha",
+   "cat": "perfume",
+   "image": "/assets/img/products/perfume-shatha.jpg",
+   "sizes": [
+    {
+     "label": "100ML",
+     "qa": 200.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 4
+  },
+  {
+   "slug": "musk-althahab",
+   "name": "مسك الذهب",
+   "name_en": "Golden Musk",
+   "cat": "musk",
+   "image": "/assets/img/products/musk-althahab.jpg",
+   "sizes": [
+    {
+     "label": "ربع تولة",
+     "qa": 120.0,
+     "kw": 15.0
+    },
+    {
+     "label": "نصف تولة",
+     "qa": 160.0,
+     "kw": 15.0
+    },
+    {
+     "label": "تولة كاملة",
+     "qa": 200.0,
+     "kw": 15.0
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 5
+  },
+  {
+   "slug": "misk-alsabah",
+   "name": "مسك الصباح",
+   "name_en": "Morning Musk",
+   "cat": "musk",
+   "image": "/assets/img/products/misk-alsabah.jpg",
+   "sizes": [
+    {
+     "label": "ربع تولة",
+     "qa": 120.0,
+     "kw": null
+    },
+    {
+     "label": "نصف تولة",
+     "qa": 160.0,
+     "kw": null
+    },
+    {
+     "label": "تولة كاملة",
+     "qa": 200.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 6
+  },
+  {
+   "slug": "misk-almasaa",
+   "name": "مسك المساء",
+   "name_en": "Evening Musk",
+   "cat": "musk",
+   "image": "/assets/img/products/misk-almasaa.jpg",
+   "sizes": [
+    {
+     "label": "ربع تولة",
+     "qa": 120.0,
+     "kw": 15.0
+    },
+    {
+     "label": "نصف تولة",
+     "qa": 160.0,
+     "kw": 15.0
+    },
+    {
+     "label": "تولة كاملة",
+     "qa": 200.0,
+     "kw": 15.0
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 7
+  },
+  {
+   "slug": "dohn-oud-laosi",
+   "name": "دهن عود لاوسي",
+   "name_en": "Laos Oud Oil",
+   "cat": "oilbrand",
+   "image": "/assets/img/products/dohn-oud-laosi.jpg",
+   "sizes": [
+    {
+     "label": "ربع تولة",
+     "qa": 130.0,
+     "kw": 15.0
+    },
+    {
+     "label": "نصف تولة",
+     "qa": 170.0,
+     "kw": 15.0
+    },
+    {
+     "label": "تولة كاملة",
+     "qa": 220.0,
+     "kw": 15.0
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 8
+  },
+  {
+   "slug": "dohn-oud-trad-taylandi",
+   "name": "دهن عود تراد التايلندي - استخدام يومي",
+   "name_en": "Thai Trat Oud Oil - Daily Use",
+   "cat": "oilbrand",
+   "image": "/assets/img/products/dohn-oud-trad-taylandi.jpg",
+   "sizes": [
+    {
+     "label": "ربع تولة",
+     "qa": 160.0,
+     "kw": null
+    },
+    {
+     "label": "نصف تولة",
+     "qa": 190.0,
+     "kw": null
+    },
+    {
+     "label": "تولة كاملة",
+     "qa": 250.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 9
+  },
+  {
+   "slug": "dohn-oud-hindi-qadim",
+   "name": "دهن عود هندي قديم",
+   "name_en": "Old Indian Oud Oil",
+   "cat": "oilbrand",
+   "image": "/assets/img/products/dohn-oud-hindi-qadim.jpg",
+   "sizes": [
+    {
+     "label": "ربع تولة",
+     "qa": 450.0,
+     "kw": null
+    },
+    {
+     "label": "نصف تولة",
+     "qa": 700.0,
+     "kw": null
+    },
+    {
+     "label": "تولة كاملة",
+     "qa": 1000.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 10
+  },
+  {
+   "slug": "dohn-oud-kambodi",
+   "name": "دهن عود كمبودي",
+   "name_en": "Cambodian Oud Oil",
+   "cat": "oilbrand",
+   "image": "/assets/img/products/dohn-oud-kambodi.jpg",
+   "sizes": [
+    {
+     "label": "ربع تولة",
+     "qa": 350.0,
+     "kw": null
+    },
+    {
+     "label": "نصف تولة",
+     "qa": 450.0,
+     "kw": null
+    },
+    {
+     "label": "تولة كاملة",
+     "qa": 750.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 11
+  },
+  {
+   "slug": "dohn-oud-trad-alnokhba",
+   "name": "دهن عود تراد النخبة",
+   "name_en": "Elite Trat Oud Oil",
+   "cat": "oilbrand",
+   "image": "/assets/img/products/dohn-oud-trad-alnokhba.jpg",
+   "sizes": [
+    {
+     "label": "ربع تولة",
+     "qa": 375.0,
+     "kw": null
+    },
+    {
+     "label": "نصف تولة",
+     "qa": 475.0,
+     "kw": null
+    },
+    {
+     "label": "تولة كاملة",
+     "qa": 1050.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 12
+  },
+  {
+   "slug": "dohn-ambar-alhoot-misk-alghazal",
+   "name": "دهن عود عمبر الحوت ومسك الغزال الأسود الطبيعي",
+   "name_en": "Oud Oil - Ambergris & Natural Black Deer Musk",
+   "cat": "oilbrand",
+   "image": "/assets/img/products/dohn-ambar-alhoot-misk-alghazal.jpg",
+   "sizes": [
+    {
+     "label": "ربع تولة",
+     "qa": 700.0,
+     "kw": null
+    },
+    {
+     "label": "نصف تولة",
+     "qa": 1200.0,
+     "kw": null
+    },
+    {
+     "label": "تولة كاملة",
+     "qa": 2000.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 13
+  },
+  {
+   "slug": "dohn-oud-bormi",
+   "name": "دهن عود بورمي",
+   "name_en": "Burmese Oud Oil",
+   "cat": "oilbrand",
+   "image": "/assets/img/products/dohn-oud-bormi.jpg",
+   "sizes": [
+    {
+     "label": "ربع تولة",
+     "qa": 350.0,
+     "kw": null
+    },
+    {
+     "label": "نصف تولة",
+     "qa": 500.0,
+     "kw": null
+    },
+    {
+     "label": "تولة كاملة",
+     "qa": 800.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 14
+  },
+  {
+   "slug": "dohn-oud-silani",
+   "name": "دهن عود سيلاني",
+   "name_en": "Ceylon Oud Oil",
+   "cat": "oilbrand",
+   "image": "/assets/img/products/dohn-oud-silani.jpg",
+   "sizes": [
+    {
+     "label": "ربع تولة",
+     "qa": 1500.0,
+     "kw": null
+    },
+    {
+     "label": "نصف تولة",
+     "qa": 2500.0,
+     "kw": null
+    },
+    {
+     "label": "تولة كاملة",
+     "qa": 4000.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 15
+  },
+  {
+   "slug": "oud-mutayyab",
+   "name": "عود مطيب",
+   "name_en": "Scented Oud",
+   "cat": "oud",
+   "image": "/assets/img/products/oud-mutayyab.jpg",
+   "sizes": [
+    {
+     "label": "36 غرام",
+     "qa": 600.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 16
+  },
+  {
+   "slug": "oud-malaki",
+   "name": "عود ملكي",
+   "name_en": "Royal Oud",
+   "cat": "oud",
+   "image": "/assets/img/products/oud-malaki.jpg",
+   "sizes": [
+    {
+     "label": "36 غرام",
+     "qa": 500.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 17
+  },
+  {
+   "slug": "oud-amber",
+   "name": "عود بالعنبر",
+   "name_en": "Amber Oud",
+   "cat": "oud",
+   "image": "/assets/img/products/oud-amber.jpg",
+   "sizes": [
+    {
+     "label": "36 غرام",
+     "qa": 300.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 18
+  },
+  {
+   "slug": "oud-hindi-siofi-super",
+   "name": "عود هندي سيوفي سوبر",
+   "name_en": "Indian Oud Seufi Super",
+   "cat": "oud",
+   "image": "/assets/img/products/oud-hindi-siofi-super.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 120.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 320.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 500.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 19
+  },
+  {
+   "slug": "oud-hindi-char-double-super",
+   "name": "عود هندي تشار دبل سوبر",
+   "name_en": "Indian Oud Char Double Super",
+   "cat": "oud",
+   "image": "/assets/img/products/oud-hindi-char-double-super.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 250.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 700.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1050.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 20
+  },
+  {
+   "slug": "oud-hindi-mori-super",
+   "name": "عود هندي موري سوبر",
+   "name_en": "Indian Oud Mori Super",
+   "cat": "oud",
+   "image": "/assets/img/products/oud-hindi-mori-super.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 130.0,
+     "kw": 12.0
+    },
+    {
+     "label": "3 تولات",
+     "qa": 330.0,
+     "kw": 12.0
+    },
+    {
+     "label": "5 تولات",
+     "qa": 500.0,
+     "kw": 12.0
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 21
+  },
+  {
+   "slug": "hindi-bebe-mori",
+   "name": "هندي بيبي موري",
+   "name_en": "Indian Baby Mori",
+   "cat": "oud",
+   "image": "/assets/img/products/hindi-bebe-mori.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 150.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 400.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 550.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 22
+  },
+  {
+   "slug": "hindi-siofi-vip",
+   "name": "هندي سيوفي VIP",
+   "name_en": "Indian Saifi VIP",
+   "cat": "oud",
+   "image": "/assets/img/products/hindi-siofi-vip.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 280.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 740.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1100.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 23
+  },
+  {
+   "slug": "hindi-hobat-alolo-alaswad",
+   "name": "هندي حبات اللولو الأسود",
+   "name_en": "Indian Black Pearl Beads Oud",
+   "cat": "oud",
+   "image": "/assets/img/products/hindi-hobat-alolo-alaswad.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 280.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 740.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1100.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 24
+  },
+  {
+   "slug": "char-hindi-mizoram-vvip",
+   "name": "تشار هندي ميزورام VVIP",
+   "name_en": "Indian Char Mizoram VVIP",
+   "cat": "oud",
+   "image": "/assets/img/products/char-hindi-mizoram-vvip.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 550.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 1500.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 2250.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 25
+  },
+  {
+   "slug": "hindi-char-vvip",
+   "name": "هندي تشار VVIP",
+   "name_en": "Indian Char VVIP",
+   "cat": "oud",
+   "image": "/assets/img/products/hindi-char-vvip.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 400.0,
+     "kw": 13.0
+    },
+    {
+     "label": "3 تولات",
+     "qa": 1050.0,
+     "kw": 13.0
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1600.0,
+     "kw": 13.0
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 26
+  },
+  {
+   "slug": "hindi-jumbo-mori-vvip",
+   "name": "هندي جامبو موري VVIP",
+   "name_en": "Indian Jumbo Mori VVIP",
+   "cat": "oud",
+   "image": "/assets/img/products/hindi-jumbo-mori-vvip.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 400.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 1050.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1600.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 27
+  },
+  {
+   "slug": "hindi-siofi-vvip",
+   "name": "هندي سيوفي VVIP",
+   "name_en": "Indian Seufi VVIP",
+   "cat": "oud",
+   "image": "/assets/img/products/hindi-siofi-vvip.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 300.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 800.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1250.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 28
+  },
+  {
+   "slug": "hindi-siofi-farz-alnokhba",
+   "name": "هندي سيوفي فرز للنخبة",
+   "name_en": "Indian Seufi Elite Selection",
+   "cat": "oud",
+   "image": "/assets/img/products/hindi-siofi-farz-alnokhba.jpg",
+   "sizes": [
+    {
+     "label": "متاح",
+     "qa": 1000.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 29
+  },
+  {
+   "slug": "trad-taylandi-triple-super",
+   "name": "تراد تايلندي تربل سوبر",
+   "name_en": "Thai Trat Triple Super",
+   "cat": "oud",
+   "image": "/assets/img/products/trad-taylandi-triple-super.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 300.0,
+     "kw": 25.0
+    },
+    {
+     "label": "3 تولات",
+     "qa": 800.0,
+     "kw": 25.0
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1250.0,
+     "kw": 25.0
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 30
+  },
+  {
+   "slug": "thai-oud-capsules",
+   "name": "كبسولات العود التايلندي",
+   "name_en": "Thai Oud Capsules",
+   "cat": "oud",
+   "image": "/assets/img/products/thai-oud-capsules.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 150.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 400.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 550.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 31
+  },
+  {
+   "slug": "char-vietnami-daily",
+   "name": "تشار فيتنامي - استخدام يومي",
+   "name_en": "Vietnamese Char - Daily Use",
+   "cat": "oud",
+   "image": "/assets/img/products/char-vietnami-daily.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 200.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 500.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 800.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 32
+  },
+  {
+   "slug": "char-vietnami-double-super",
+   "name": "تشار فيتنامي دبل سوبر",
+   "name_en": "Vietnamese Char Double Super",
+   "cat": "oud",
+   "image": "/assets/img/products/char-vietnami-double-super.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 230.0,
+     "kw": 15.0
+    },
+    {
+     "label": "3 تولات",
+     "qa": 620.0,
+     "kw": 15.0
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1000.0,
+     "kw": 15.0
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 33
+  },
+  {
+   "slug": "char-vietnami-altamayoz",
+   "name": "تشار فيتنامي التميز",
+   "name_en": "Vietnamese Char Excellence",
+   "cat": "oud",
+   "image": "/assets/img/products/char-vietnami-altamayoz.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 300.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 800.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1100.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 34
+  },
+  {
+   "slug": "oud-vietnami-zawaya-double-super",
+   "name": "عود فيتنامي زوايا دبل سوبر",
+   "name_en": "Vietnamese Oud Zawaya Double Super",
+   "cat": "oud",
+   "image": "/assets/img/products/oud-vietnami-zawaya-double-super.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 250.0,
+     "kw": 10.0
+    },
+    {
+     "label": "3 تولات",
+     "qa": 650.0,
+     "kw": 10.0
+    },
+    {
+     "label": "5 تولات",
+     "qa": 950.0,
+     "kw": 10.0
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 35
+  },
+  {
+   "slug": "oud-vietnami-alshoyoukh",
+   "name": "عود فيتنامي الشيوخ",
+   "name_en": "Vietnamese Oud Al Shuyukh",
+   "cat": "oud",
+   "image": "/assets/img/products/oud-vietnami-alshoyoukh.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 300.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 800.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1250.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 36
+  },
+  {
+   "slug": "oud-vietnami-royal",
+   "name": "عود فيتنامي رويال",
+   "name_en": "Royal Vietnamese Oud",
+   "cat": "oud",
+   "image": "/assets/img/products/oud-vietnami-royal.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 450.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 1100.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1500.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 37
+  },
+  {
+   "slug": "oud-kambodi-ahmar",
+   "name": "العود الكمبودي الأحمر",
+   "name_en": "Red Cambodian Oud",
+   "cat": "oud",
+   "image": "/assets/img/products/oud-kambodi-ahmar.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 250.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 700.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1050.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 38
+  },
+  {
+   "slug": "kambodi-red-triple-super",
+   "name": "الكمبودي الأحمر تربل سوبر",
+   "name_en": "Red Cambodian Triple Super",
+   "cat": "oud",
+   "image": "/assets/img/products/kambodi-red-triple-super.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 350.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 950.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1350.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 39
+  },
+  {
+   "slug": "oud-kambodi-alzaman-aljamil",
+   "name": "عود كمبودي الزمن الجميل",
+   "name_en": "Cambodian Oud - The Golden Era",
+   "cat": "oud",
+   "image": "/assets/img/products/oud-kambodi-alzaman-aljamil.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 600.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 1500.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 2200.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 40
+  },
+  {
+   "slug": "kalimantan-bontiank-super",
+   "name": "كلمنتان بونتيانك سوبر",
+   "name_en": "Pontianak Clementan Super",
+   "cat": "oud",
+   "image": "/assets/img/products/kalimantan-bontiank-super.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 150.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 400.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 500.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 41
+  },
+  {
+   "slug": "kalimantan-bontiank-double-super",
+   "name": "كلمنتان بونتيانك دبل سوبر",
+   "name_en": "Pontianak Clementan Double Super",
+   "cat": "oud",
+   "image": "/assets/img/products/kalimantan-bontiank-double-super.jpg",
+   "sizes": [
+    {
+     "label": "تولة",
+     "qa": 350.0,
+     "kw": null
+    },
+    {
+     "label": "3 تولات",
+     "qa": 950.0,
+     "kw": null
+    },
+    {
+     "label": "5 تولات",
+     "qa": 1350.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 42
+  },
+  {
+   "slug": "kalimantan-bontiank-farz-alnokhba",
+   "name": "كلمنتان بونتيانك فرز للنخبة",
+   "name_en": "Pontianak Clementan Elite Selection",
+   "cat": "oud",
+   "image": "/assets/img/products/kalimantan-bontiank-farz-alnokhba.jpg",
+   "sizes": [
+    {
+     "label": "5 تولات",
+     "qa": 1500.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 43
+  },
+  {
+   "slug": "oud-silani-qadim",
+   "name": "عود سيلاني قديم",
+   "name_en": "Old Ceylon Oud",
+   "cat": "oud",
+   "image": "/assets/img/products/oud-silani-qadim.jpg",
+   "sizes": [
+    {
+     "label": "5 تولات",
+     "qa": 2000.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 44
+  },
+  {
+   "slug": "event-stand",
+   "name": "ستاند المناسبات",
+   "name_en": "Event Stand",
+   "cat": "gift",
+   "image": "/assets/img/products/event-stand.jpg",
+   "sizes": [
+    {
+     "label": "25 شخص",
+     "qa": 1600.0,
+     "kw": null
+    },
+    {
+     "label": "35 شخص",
+     "qa": 2100.0,
+     "kw": null
+    },
+    {
+     "label": "40 شخص",
+     "qa": 2400.0,
+     "kw": null
+    },
+    {
+     "label": "100 شخص + عاملة ضيافة واحدة",
+     "qa": 4600.0,
+     "kw": null
+    }
+   ],
+   "desc": "",
+   "hidden": false,
+   "sort": 45
+  }
+ ]
+}

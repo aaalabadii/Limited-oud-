@@ -9,7 +9,8 @@
 window.LO_CONFIG = {
   // رابط الـ API الخاص بالمتجر بعد الاستضافة، مثال:
   // "https://api.limitedoud.com" — اتركه فارغًا "" أثناء التطوير المحلي.
-  API_BASE_URL: "",
+  // على الاستضافة الحقيقية: نفس رابط الموقع (الخادم والموقع بمكان واحد على Cloudflare)
+  API_BASE_URL: (location.protocol === "http:" || location.protocol === "https:") ? location.origin : "",
 
   // نقاط النهاية المتوقعة على الخادم (عدّل المسارات لتطابق الـ API الفعلي):
   ENDPOINTS: {
@@ -20,7 +21,7 @@ window.LO_CONFIG = {
 
   // اسم مزود الدفع المستقبلي (مثال: "stripe" أو "tap" أو "moyasar") — إعلامي فقط،
   // الاستخدام الفعلي يتم من جهة الخادم بعد إرسال الطلب.
-  PAYMENT_PROVIDER: "",
+  PAYMENT_PROVIDER: "myfatoorah",
 
   CURRENCY: "QAR",
   COUNTRY: "QA"

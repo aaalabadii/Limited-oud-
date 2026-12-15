@@ -345,6 +345,7 @@
   }
 
   function apply() {
+    if (window.LO_EXTRA_DICT && !apply.__merged) { for (var k in window.LO_EXTRA_DICT) { if (!DICT[k]) DICT[k] = window.LO_EXTRA_DICT[k]; } apply.__merged = true; }
     var lang = getLang();
     setDocDirection(lang);
     applyToHead(lang);
