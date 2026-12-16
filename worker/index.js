@@ -181,16 +181,7 @@ function renderShop(products) {
   return fill(SHOP_TPL, { GRID: grid }).replace("</head>", bootScript(products) + "</head>");
 }
 
-// الرئيسية: قسم "مختارات من المتجر" من المنتجات المحفوظة (أول 12 + منتجات الكويت)
-function renderHome(tpl, products) {
-  const vis = products.filter(p => !p.hidden);
-  const picks = vis.slice(0, 12).concat(vis.slice(12).filter(p => kwPrices(p).length));
-  const cards = picks.map((p, i) => cardHtml(p, i, "").replace('class="card reveal"', 'class="card"')).join("\n");
-  const out = tpl.replace(/<!--FEATURED:START-->[\s\S]*?<!--FEATURED:END-->/, () => `<!--FEATURED:START-->\n${cards}\n<!--FEATURED:END-->`);
-  return out.replace("</head>", bootScript(products) + "</head>");
-}
-
-function renderProduct(p, products, origin = "") {
+function renderProduct(p, products) {
   const sizes = p.sizes || [];
   const btns = sizes.map((s, i) =>
     `<button class="size-opt${i === 0 ? " active" : ""}" data-size="${esc(s.label)}" data-price="${fmt(s.qa)}"${s.kw ? ` data-price-kw="${fmt(s.kw)}"` : ""}>${esc(s.label || "—")}</button>`).join("");
@@ -202,7 +193,6 @@ function renderProduct(p, products, origin = "") {
     IMG: esc(imgSrc(p, "../")), PRICE: `${fmt(sizes[0] ? sizes[0].qa : 0)} ر.ق`, SIZES: btns,
     SIZEHIDE: sizes.length === 1 && !sizes[0].label ? ' style="display:none"' : "",
     DESC: desc, RELATED: related,
-    OGIMG: esc(origin + (p.image ? (p.image.startsWith("/") ? p.image : "/" + p.image) : "/assets/img/og-image.jpg")),
   }).replace("</head>", bootScript(products) + "</head>");
 }
 
@@ -395,20 +385,12 @@ export default {
         const products = await store.listProducts();
         return new Response(renderShop(products), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" } });
       }
-      if (path === "/" || path === "/index.html") {
-        const res = await env.ASSETS.fetch(new Request(url.origin + "/", { headers: req.headers }));
-        if (res.ok) {
-          const products = await store.listProducts();
-          const html = renderHome(await res.text(), products);
-          return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" } });
-        }
-      }
       const pm = path.match(/^\/products\/([^/]+?)(?:\.html)?$/);
       if (pm) {
         const products = await store.listProducts();
         const p = products.find(x => x.slug === decodeURIComponent(pm[1]));
         if (!p || p.hidden) return Response.redirect(url.origin + "/shop.html", 302);
-        return new Response(renderProduct(p, products, url.origin), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" } });
+        return new Response(renderProduct(p, products), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" } });
       }
     } catch (e) {
       console.error(e);

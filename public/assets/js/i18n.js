@@ -100,7 +100,7 @@
 "ملاحظات على الطلب (اختياري)": "Order notes (optional)",
 "تأكيد الطلب": "Confirm Order",
 "شكرًا لطلبكم": "Thank You for Your Order",
-"سيتواصل معكم فريقنا قريبًا لتأكيد التوصيل.": "Our team will contact you shortly to confirm delivery.",
+"سيتواصل معكم فريقنا قريبًا لتأكيد التوصيل داخل قطر.": "Our team will contact you shortly to confirm delivery within Qatar.",
 "متابعة التسوق": "Continue Shopping",
 "الشحن داخل قطر": "Shipping within Qatar",
 "الرئيسية / عن Limited Oud": "Home / About Limited Oud",
