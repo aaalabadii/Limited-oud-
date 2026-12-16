@@ -434,3 +434,4 @@ html[dir="ltr"] .story-media::before{inset:22px 22px -22px -22px}
 [data-country-choice]{font-family:var(--font-body)!important;border-radius:0!important;transition:.3s}
 [data-country-choice]:hover{border-color:var(--ink)!important;background:var(--cream)!important}
 .section-title + .why-grid,.section-title + .faq{margin-top:56px}
+#order-success > svg{width:56px;height:56px;stroke:var(--gold);margin:0 auto}
