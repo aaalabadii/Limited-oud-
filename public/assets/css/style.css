@@ -17,9 +17,9 @@
   --line-light:rgba(247,242,234,.14);
   --radius:0px;
   --container:1240px;
-  --font-display:'Amiri','El Messiri',serif;
+  --font-display:'El Messiri','Tajawal',sans-serif;
   --font-en:'Cormorant Garamond',serif;
-  --font-body:'IBM Plex Sans Arabic','Tajawal',sans-serif;
+  --font-body:'Tajawal','Cairo',sans-serif;
   --ease:cubic-bezier(.22,.61,.36,1);
 }
 
