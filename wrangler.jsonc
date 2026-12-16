@@ -1,5 +1,6 @@
+// إعدادات النشر على Cloudflare — لا تعدّل إلا إذا كنت تعرف ماذا تفعل
 {
-  // إعدادات النشر على Cloudflare — لا تعدّل إلا إذا طلب منك أحمد
+  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "limited-oud",
   "main": "worker/index.js",
   "compatibility_date": "2025-09-01",
@@ -8,10 +9,22 @@
     "binding": "ASSETS",
     "run_worker_first": true
   },
+  // قاعدة البيانات الحقيقية للمتجر (منتجات، طلبات، رسائل، إعدادات)
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "limited-oud-db",
+      "database_id": "760fc04f-8431-4f0b-b032-df4d00249943",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // التخزين القديم — باقي فقط لنقل البيانات القديمة لـ D1 مرة وحدة
   "durable_objects": {
     "bindings": [{ "name": "STORE", "class_name": "Store" }]
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Store"] }],
-  "rules": [{ "type": "Text", "globs": ["**/*.html"], "fallthrough": true }],
+  // لتخزين الصور على R2 لاحقًا: فعّل R2 من لوحة Cloudflare، أنشئ bucket باسم limited-oud-media، ثم أزل علامات التعليق:
+  // "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "limited-oud-media" }],
+  "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }],
   "observability": { "enabled": true }
 }
