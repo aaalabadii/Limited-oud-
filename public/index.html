@@ -8,7 +8,7 @@
 <meta name="description" content="Limited Oud — عطور وعود فاخر، أدهان عود أصيلة ومجموعات هدايا مختارة بعناية، شحن داخل قطر.">
 <link rel="icon" href="assets/img/logo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -40,153 +40,381 @@
 </header>
 
 <section class="hero">
-  <div class="hero-ring"></div>
-  <div class="hero-ring r2"></div>
   <div class="hero-content">
-    <div class="hero-bottle"><svg viewBox="0 0 64 64" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="24" y="10" width="16" height="9" rx="1.5"/>
-      <path d="M27 19h10l3 6v25a3 3 0 0 1-3 3H27a3 3 0 0 1-3-3V25l3-6z"/>
-      <path d="M24 34h16"/>
-      <path d="M28 7h8"/>
-    </svg></div>
     <div class="hero-eyebrow">LIMITED OUD</div>
-    <h1>عطور صُممت<br>لتترك أثرًا</h1>
+    <h1>عطور صُممت<br><em>لتترك أثرًا</em></h1>
     <p>عود فاخر للذوق الرفيع — أدهان عود أصيلة، عطور مركّبة بعناية، ومجموعات هدايا تُختار لتُروى قصتها لا لتُنسى رائحتها فقط.</p>
     <div class="hero-actions">
       <a href="shop.html" class="btn gold">اكتشف المجموعة</a>
-      <a href="about.html" class="btn outline" style="color:var(--cream);border-color:rgba(248,243,233,.5)">قصة العلامة</a>
+      <a href="about.html" class="btn ghost-light">قصة العلامة</a>
+    </div>
+  </div>
+  <div class="hero-media"><img src="assets/img/products/perfume-abq.jpg" alt="عطر العبق" fetchpriority="high"></div>
+</section>
+
+<div class="trust-strip" aria-hidden="true"><div class="trust-track">
+  <span>أدهان عود أصيلة</span><span>خامات من غابات الهند وفيتنام وكمبوديا ولاوس</span><span>تغليف فاخر</span><span>مرخّص من وزارة التجارة والصناعة</span><span>التوصيل داخل قطر والكويت</span>
+  <span>أدهان عود أصيلة</span><span>خامات من غابات الهند وفيتنام وكمبوديا ولاوس</span><span>تغليف فاخر</span><span>مرخّص من وزارة التجارة والصناعة</span><span>التوصيل داخل قطر والكويت</span>
+</div></div>
+
+<section class="section" id="collections"><div class="container">
+  <div class="eyebrow reveal">COLLECTIONS</div>
+  <h2 class="section-title reveal">تسوّق حسب المجموعة</h2>
+  <p class="section-sub reveal">من العطور المركّبة إلى العود الخام وأدهانه — كل مجموعة مختارة بعناية.</p>
+  <div class="grid cols-4">
+    <a href="shop.html#perfume" class="collection reveal"><img src="assets/img/products/perfume-areej.jpg" alt="عطور" loading="lazy"><div><div class="collection-name">عطور</div><div class="collection-count">اكتشف</div></div></a>
+    <a href="shop.html#oud" class="collection reveal"><img src="assets/img/products/oud-silani-qadim.jpg" alt="العود" loading="lazy"><div><div class="collection-name">العود</div><div class="collection-count">اكتشف</div></div></a>
+    <a href="shop.html#oilbrand" class="collection reveal"><img src="assets/img/products/dohn-oud-laosi.jpg" alt="أدهان العود" loading="lazy"><div><div class="collection-name">أدهان العود</div><div class="collection-count">اكتشف</div></div></a>
+    <a href="shop.html#gift" class="collection reveal"><img src="assets/img/products/event-stand.jpg" alt="مجموعات وهدايا" loading="lazy"><div><div class="collection-name">مجموعات وهدايا</div><div class="collection-count">اكتشف</div></div></a>
+  </div>
+</div></section>
+
+<section class="section sand" id="featured"><div class="container">
+  <div class="featured-head">
+    <div><div class="eyebrow start reveal">THE SELECTION</div><h2 class="section-title reveal">مختارات من المتجر</h2></div>
+    <a href="shop.html" class="link-arrow reveal">عرض كل المنتجات</a>
+  </div>
+  <div class="rail" data-featured>
+<!--FEATURED:START-->
+<div class="card" data-card data-cat="perfume" data-price="200" data-idx="0" data-slug="perfume-abq">
+      <div class="card-media"><img src="assets/img/products/perfume-abq.jpg" alt="عطر العبق" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">عطور</span>
+        <h3 class="card-name">عطر العبق</h3>
+        <div class="card-foot">
+          <span class="price">200 ر.ق </span>
+          <button class="add-btn" data-quick-add data-slug="perfume-abq" data-name="عطر العبق" data-size="100ML" data-price="200" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/perfume-abq.html" aria-label="عطر العبق"></a>
+    </div>
+<div class="card" data-card data-cat="perfume" data-price="250" data-idx="1" data-slug="perfume-areej">
+      <div class="card-media"><img src="assets/img/products/perfume-areej.jpg" alt="عطر الأريج" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">عطور</span>
+        <h3 class="card-name">عطر الأريج</h3>
+        <div class="card-foot">
+          <span class="price">250 ر.ق </span>
+          <button class="add-btn" data-quick-add data-slug="perfume-areej" data-name="عطر الأريج" data-size="100ML" data-price="250" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/perfume-areej.html" aria-label="عطر الأريج"></a>
+    </div>
+<div class="card" data-card data-cat="perfume" data-price="200" data-idx="2" data-slug="perfume-fouh">
+      <div class="card-media"><img src="assets/img/products/perfume-fouh.jpg" alt="عطر الفوح" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">عطور</span>
+        <h3 class="card-name">عطر الفوح</h3>
+        <div class="card-foot">
+          <span class="price">200 ر.ق </span>
+          <button class="add-btn" data-quick-add data-slug="perfume-fouh" data-name="عطر الفوح" data-size="100ML" data-price="200" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/perfume-fouh.html" aria-label="عطر الفوح"></a>
+    </div>
+<div class="card" data-card data-cat="perfume" data-price="200" data-idx="3" data-slug="perfume-abeer">
+      <div class="card-media"><img src="assets/img/products/perfume-abeer.jpg" alt="عطر العبير" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">عطور</span>
+        <h3 class="card-name">عطر العبير</h3>
+        <div class="card-foot">
+          <span class="price">200 ر.ق </span>
+          <button class="add-btn" data-quick-add data-slug="perfume-abeer" data-name="عطر العبير" data-size="100ML" data-price="200" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/perfume-abeer.html" aria-label="عطر العبير"></a>
+    </div>
+<div class="card" data-card data-cat="perfume" data-price="200" data-idx="4" data-slug="perfume-shatha">
+      <div class="card-media"><img src="assets/img/products/perfume-shatha.jpg" alt="عطر الشذا" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">عطور</span>
+        <h3 class="card-name">عطر الشذا</h3>
+        <div class="card-foot">
+          <span class="price">200 ر.ق </span>
+          <button class="add-btn" data-quick-add data-slug="perfume-shatha" data-name="عطر الشذا" data-size="100ML" data-price="200" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/perfume-shatha.html" aria-label="عطر الشذا"></a>
+    </div>
+<div class="card" data-card data-cat="musk" data-price="120" data-idx="5" data-slug="musk-althahab" data-kw="15">
+      <div class="card-media"><img src="assets/img/products/musk-althahab.jpg" alt="مسك الذهب" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">مسك</span>
+        <h3 class="card-name">مسك الذهب</h3>
+        <div class="card-foot">
+          <span class="price">120 ر.ق <small>ابتداءً من</small></span>
+          <button class="add-btn" data-quick-add data-slug="musk-althahab" data-name="مسك الذهب" data-size="ربع تولة" data-price="120" data-price-kw="15" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/musk-althahab.html" aria-label="مسك الذهب"></a>
+    </div>
+<div class="card" data-card data-cat="musk" data-price="120" data-idx="6" data-slug="misk-alsabah">
+      <div class="card-media"><img src="assets/img/products/misk-alsabah.jpg" alt="مسك الصباح" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">مسك</span>
+        <h3 class="card-name">مسك الصباح</h3>
+        <div class="card-foot">
+          <span class="price">120 ر.ق <small>ابتداءً من</small></span>
+          <button class="add-btn" data-quick-add data-slug="misk-alsabah" data-name="مسك الصباح" data-size="ربع تولة" data-price="120" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/misk-alsabah.html" aria-label="مسك الصباح"></a>
+    </div>
+<div class="card" data-card data-cat="musk" data-price="120" data-idx="7" data-slug="misk-almasaa" data-kw="15">
+      <div class="card-media"><img src="assets/img/products/misk-almasaa.jpg" alt="مسك المساء" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">مسك</span>
+        <h3 class="card-name">مسك المساء</h3>
+        <div class="card-foot">
+          <span class="price">120 ر.ق <small>ابتداءً من</small></span>
+          <button class="add-btn" data-quick-add data-slug="misk-almasaa" data-name="مسك المساء" data-size="ربع تولة" data-price="120" data-price-kw="15" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/misk-almasaa.html" aria-label="مسك المساء"></a>
+    </div>
+<div class="card" data-card data-cat="oilbrand" data-price="130" data-idx="8" data-slug="dohn-oud-laosi" data-kw="15">
+      <div class="card-media"><img src="assets/img/products/dohn-oud-laosi.jpg" alt="دهن عود لاوسي" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">أدهان عود</span>
+        <h3 class="card-name">دهن عود لاوسي</h3>
+        <div class="card-foot">
+          <span class="price">130 ر.ق <small>ابتداءً من</small></span>
+          <button class="add-btn" data-quick-add data-slug="dohn-oud-laosi" data-name="دهن عود لاوسي" data-size="ربع تولة" data-price="130" data-price-kw="15" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/dohn-oud-laosi.html" aria-label="دهن عود لاوسي"></a>
+    </div>
+<div class="card" data-card data-cat="oilbrand" data-price="160" data-idx="9" data-slug="dohn-oud-trad-taylandi">
+      <div class="card-media"><img src="assets/img/products/dohn-oud-trad-taylandi.jpg" alt="دهن عود تراد التايلندي - استخدام يومي" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">أدهان عود</span>
+        <h3 class="card-name">دهن عود تراد التايلندي - استخدام يومي</h3>
+        <div class="card-foot">
+          <span class="price">160 ر.ق <small>ابتداءً من</small></span>
+          <button class="add-btn" data-quick-add data-slug="dohn-oud-trad-taylandi" data-name="دهن عود تراد التايلندي - استخدام يومي" data-size="ربع تولة" data-price="160" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/dohn-oud-trad-taylandi.html" aria-label="دهن عود تراد التايلندي - استخدام يومي"></a>
+    </div>
+<div class="card" data-card data-cat="oilbrand" data-price="450" data-idx="10" data-slug="dohn-oud-hindi-qadim">
+      <div class="card-media"><img src="assets/img/products/dohn-oud-hindi-qadim.jpg" alt="دهن عود هندي قديم" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">أدهان عود</span>
+        <h3 class="card-name">دهن عود هندي قديم</h3>
+        <div class="card-foot">
+          <span class="price">450 ر.ق <small>ابتداءً من</small></span>
+          <button class="add-btn" data-quick-add data-slug="dohn-oud-hindi-qadim" data-name="دهن عود هندي قديم" data-size="ربع تولة" data-price="450" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/dohn-oud-hindi-qadim.html" aria-label="دهن عود هندي قديم"></a>
+    </div>
+<div class="card" data-card data-cat="oilbrand" data-price="350" data-idx="11" data-slug="dohn-oud-kambodi">
+      <div class="card-media"><img src="assets/img/products/dohn-oud-kambodi.jpg" alt="دهن عود كمبودي" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">أدهان عود</span>
+        <h3 class="card-name">دهن عود كمبودي</h3>
+        <div class="card-foot">
+          <span class="price">350 ر.ق <small>ابتداءً من</small></span>
+          <button class="add-btn" data-quick-add data-slug="dohn-oud-kambodi" data-name="دهن عود كمبودي" data-size="ربع تولة" data-price="350" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/dohn-oud-kambodi.html" aria-label="دهن عود كمبودي"></a>
+    </div>
+<div class="card" data-card data-cat="oud" data-price="130" data-idx="12" data-slug="oud-hindi-mori-super" data-kw="12">
+      <div class="card-media"><img src="assets/img/products/oud-hindi-mori-super.jpg" alt="عود هندي موري سوبر" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">بخور وعود خام</span>
+        <h3 class="card-name">عود هندي موري سوبر</h3>
+        <div class="card-foot">
+          <span class="price">130 ر.ق <small>ابتداءً من</small></span>
+          <button class="add-btn" data-quick-add data-slug="oud-hindi-mori-super" data-name="عود هندي موري سوبر" data-size="تولة" data-price="130" data-price-kw="12" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/oud-hindi-mori-super.html" aria-label="عود هندي موري سوبر"></a>
+    </div>
+<div class="card" data-card data-cat="oud" data-price="400" data-idx="13" data-slug="hindi-char-vvip" data-kw="13">
+      <div class="card-media"><img src="assets/img/products/hindi-char-vvip.jpg" alt="هندي تشار VVIP" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">بخور وعود خام</span>
+        <h3 class="card-name">هندي تشار VVIP</h3>
+        <div class="card-foot">
+          <span class="price">400 ر.ق <small>ابتداءً من</small></span>
+          <button class="add-btn" data-quick-add data-slug="hindi-char-vvip" data-name="هندي تشار VVIP" data-size="تولة" data-price="400" data-price-kw="13" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/hindi-char-vvip.html" aria-label="هندي تشار VVIP"></a>
+    </div>
+<div class="card" data-card data-cat="oud" data-price="300" data-idx="14" data-slug="trad-taylandi-triple-super" data-kw="25">
+      <div class="card-media"><img src="assets/img/products/trad-taylandi-triple-super.jpg" alt="تراد تايلندي تربل سوبر" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">بخور وعود خام</span>
+        <h3 class="card-name">تراد تايلندي تربل سوبر</h3>
+        <div class="card-foot">
+          <span class="price">300 ر.ق <small>ابتداءً من</small></span>
+          <button class="add-btn" data-quick-add data-slug="trad-taylandi-triple-super" data-name="تراد تايلندي تربل سوبر" data-size="تولة" data-price="300" data-price-kw="25" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/trad-taylandi-triple-super.html" aria-label="تراد تايلندي تربل سوبر"></a>
+    </div>
+<div class="card" data-card data-cat="oud" data-price="230" data-idx="15" data-slug="char-vietnami-double-super" data-kw="15">
+      <div class="card-media"><img src="assets/img/products/char-vietnami-double-super.jpg" alt="تشار فيتنامي دبل سوبر" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">بخور وعود خام</span>
+        <h3 class="card-name">تشار فيتنامي دبل سوبر</h3>
+        <div class="card-foot">
+          <span class="price">230 ر.ق <small>ابتداءً من</small></span>
+          <button class="add-btn" data-quick-add data-slug="char-vietnami-double-super" data-name="تشار فيتنامي دبل سوبر" data-size="تولة" data-price="230" data-price-kw="15" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/char-vietnami-double-super.html" aria-label="تشار فيتنامي دبل سوبر"></a>
+    </div>
+<div class="card" data-card data-cat="oud" data-price="250" data-idx="16" data-slug="oud-vietnami-zawaya-double-super" data-kw="10">
+      <div class="card-media"><img src="assets/img/products/oud-vietnami-zawaya-double-super.jpg" alt="عود فيتنامي زوايا دبل سوبر" loading="lazy"></div>
+      <div class="card-body">
+        <span class="card-cat">بخور وعود خام</span>
+        <h3 class="card-name">عود فيتنامي زوايا دبل سوبر</h3>
+        <div class="card-foot">
+          <span class="price">250 ر.ق <small>ابتداءً من</small></span>
+          <button class="add-btn" data-quick-add data-slug="oud-vietnami-zawaya-double-super" data-name="عود فيتنامي زوايا دبل سوبر" data-size="تولة" data-price="250" data-price-kw="10" aria-label="أضف إلى السلة"><svg viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="9" cy="21" r="1"/><circle cx="18" cy="21" r="1"/>
+      <path d="M2 3h2l2.4 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L21 7H6"/>
+    </svg></button>
+        </div>
+      </div>
+      <a class="card-link" href="products/oud-vietnami-zawaya-double-super.html" aria-label="عود فيتنامي زوايا دبل سوبر"></a>
+    </div>
+<!--FEATURED:END-->
+  </div>
+</div></section>
+
+<section class="section"><div class="container story">
+  <div class="story-media reveal"><img src="assets/img/products/oud-vietnami-royal.jpg" alt="Limited Oud" loading="lazy"></div>
+  <div class="story-text reveal">
+    <div class="eyebrow start">OUR STORY</div>
+    <h2>رحلة في عالم العطر والعود</h2>
+    <p>بدأت Limited Oud من شغف حقيقي بالعود الأصيل، وسعي دؤوب للوصول إلى أدق الخامات من غابات الهند وفيتنام وكمبوديا ولاوس، لنقدّم لكم تجربة فاخرة تليق بذوقكم.</p>
+    <p>كل قطعة عود وكل قطرة دهن تمرّ بعناية فائقة قبل أن تصل إليكم، لتحمل معها عبق الأصالة وفخامة التفاصيل.</p>
+    <a href="about.html" class="link-arrow">اقرأ المزيد عنا</a>
+  </div>
+</div></section>
+
+<section class="section sand" id="notes"><div class="container">
+  <div class="eyebrow reveal">FRAGRANCE EXPERIENCE</div>
+  <h2 class="section-title reveal">رحلة العطر</h2>
+  <p class="section-sub reveal">كل عطر يُروى على ثلاث طبقات متتالية، تتكشف مع الوقت لتمنحك تجربة متكاملة.</p>
+  <div class="notes-wrap">
+    <div class="note-item reveal">
+      <div class="note-circle"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30C8 16 18 8 32 8c0 14-8 24-22 22z"/><path d="M11 29 26 11"/></svg></div>
+      <div class="note-label">TOP NOTES</div>
+      <div class="note-title">الافتتاحية</div>
+      <p class="note-desc">أولى الانطباعات — نضارة تلامس الحواس فور الاستخدام.</p>
+    </div>
+    <div class="note-item reveal">
+      <div class="note-circle"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="4.5"/><path d="M20 4c4 0 6 3 6 7s-2 6-6 6-6-2-6-6 2-7 6-7z"/><path d="M20 36c4 0 6-3 6-7s-2-6-6-6-6 2-6 6 2 7 6 7z"/><path d="M4 20c0-4 3-6 7-6s6 2 6 6-2 6-6 6-7-2-7-6z"/><path d="M36 20c0 4-3 6-7 6s-6-2-6-6 2-6 6-6 7 2 7 6z"/></svg></div>
+      <div class="note-label">HEART NOTES</div>
+      <div class="note-title">قلب العطر</div>
+      <p class="note-desc">جوهر الرائحة، حيث تتكشف الشخصية الحقيقية للعطر.</p>
+    </div>
+    <div class="note-item reveal">
+      <div class="note-circle"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6c6 9 10 14 10 19a10 10 0 0 1-20 0c0-5 4-10 10-19z"/></svg></div>
+      <div class="note-label">BASE NOTES</div>
+      <div class="note-title">القاعدة</div>
+      <p class="note-desc">الأثر الذي يبقى، ثبات دافئ يرافقك لساعات طويلة.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="section dark"><div class="container">
+  <div class="eyebrow reveal" style="color:var(--gold-soft)">WHY LIMITED OUD</div>
+  <h2 class="section-title reveal">لماذا Limited Oud</h2>
+  
+  <div class="why-grid">
+    <div class="why-item reveal"><span class="seal"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 5 25 15 36 17 28 25 30 36 20 30 10 36 12 25 4 17 15 15z"/></svg></span><h4>جودة عالية</h4><p>خامات مختارة من أرقى غابات العود حول العالم.</p></div>
+    <div class="why-item reveal"><span class="seal"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 6v6c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h4>عطور مختارة بعناية</h4><p>كل قطعة تمر بفحص دقيق قبل أن تصل إليك.</p></div>
+    <div class="why-item reveal"><span class="seal"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="19" height="14" rx="1.5"/><path d="M22 18h8l6 6v3h-14z"/><circle cx="12" cy="30" r="3"/><circle cx="29" cy="30" r="3"/></svg></span><h4>شحن داخل قطر</h4><p>توصيل مخصص لعملائنا داخل دولة قطر.</p></div>
+    <div class="why-item reveal"><span class="seal"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="14" width="26" height="20" rx="1.5"/><path d="M7 22h26"/><path d="M20 14v20"/><path d="M20 14c-3-6 2-9 4-6-2-3 3-6 4 0"/></svg></span><h4>تغليف فاخر</h4><p>تغليف يليق بفخامة المنتج وقيمة الهدية.</p></div>
+    <div class="why-item reveal"><span class="seal"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22v-3a14 14 0 0 1 28 0v3"/><rect x="4" y="22" width="7" height="10" rx="2"/><rect x="29" y="22" width="7" height="10" rx="2"/><path d="M36 32c0 4-4 6-9 6"/></svg></span><h4>خدمة عملاء</h4><p>فريق مخصص لمرافقتكم من الاختيار حتى الاستلام.</p></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="container"><div class="eyebrow reveal">FAQ</div><h2 class="section-title reveal">أسئلة شائعة</h2><div class="faq reveal"><div class="faq-item">
+      <button class="faq-q"><span>ما هي مناطق التوصيل؟</span><svg viewBox="0 0 20 20" stroke-width="1.6" stroke-linecap="round"><path d="M10 3v14M3 10h14"/></svg></button>
+      <div class="faq-a"><p>نوفر التوصيل داخل دولة قطر لجميع المناطق، مع إمكانية التوصيل السريع حسب المنطقة.</p></div>
+    </div><div class="faq-item">
+      <button class="faq-q"><span>ما هي طرق الدفع المتاحة؟</span><svg viewBox="0 0 20 20" stroke-width="1.6" stroke-linecap="round"><path d="M10 3v14M3 10h14"/></svg></button>
+      <div class="faq-a"><p>الدفع عند الاستلام، أو التحويل البنكي، بالإضافة إلى وسائل الدفع الإلكتروني المتاحة قريبًا.</p></div>
+    </div><div class="faq-item">
+      <button class="faq-q"><span>هل يمكن استبدال المنتج؟</span><svg viewBox="0 0 20 20" stroke-width="1.6" stroke-linecap="round"><path d="M10 3v14M3 10h14"/></svg></button>
+      <div class="faq-a"><p>نعم، يمكن استبدال المنتج خلال 3 أيام من الاستلام بشرط أن يكون بحالته الأصلية.</p></div>
+    </div><div class="faq-item">
+      <button class="faq-q"><span>كم تستغرق مدة التوصيل؟</span><svg viewBox="0 0 20 20" stroke-width="1.6" stroke-linecap="round"><path d="M10 3v14M3 10h14"/></svg></button>
+      <div class="faq-a"><p>عادة ما يصل طلبكم خلال 1-3 أيام عمل داخل قطر.</p></div>
+    </div><div class="faq-item">
+      <button class="faq-q"><span>هل المنتجات أصلية؟</span><svg viewBox="0 0 20 20" stroke-width="1.6" stroke-linecap="round"><path d="M10 3v14M3 10h14"/></svg></button>
+      <div class="faq-a"><p>جميع منتجاتنا مصدرها مباشر من الخامات الأصيلة، ونحن مرخصون من وزارة التجارة والصناعة.</p></div>
+    </div></div></div></section>
+
+<section class="cta-band">
+  <img src="assets/img/products/event-stand.jpg" alt="" loading="lazy">
+  <div class="container">
+    <div class="eyebrow reveal" style="color:var(--gold-soft)">CONTACT</div>
+    <h2 class="reveal">تواصل معنا</h2>
+    <p class="reveal">فريق مخصص لمرافقتكم من الاختيار حتى الاستلام.</p>
+    <div class="hero-actions reveal">
+      <a href="https://wa.me/97460010506" class="btn gold">واتساب</a>
+      <a href="shop.html" class="btn ghost-light">المتجر</a>
     </div>
   </div>
 </section>
-<section class="section sand" id="collections"><div class="container"><div class="eyebrow reveal">COLLECTIONS</div><h2 class="section-title reveal">تسوّق حسب المجموعة</h2><div class="grid cols-4"><a href="shop.html#perfume" class="collection reveal">
-          <svg viewBox="0 0 64 64" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="24" y="10" width="16" height="9" rx="1.5"/>
-      <path d="M27 19h10l3 6v25a3 3 0 0 1-3 3H27a3 3 0 0 1-3-3V25l3-6z"/>
-      <path d="M24 34h16"/>
-      <path d="M28 7h8"/>
-    </svg>
-          <div><div class="collection-name">عطور</div><div class="collection-count">5 منتجًا</div></div>
-        </a><a href="shop.html#oud" class="collection reveal">
-          <svg viewBox="0 0 64 64" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M14 40l9-20 6 4-8 20z"/>
-      <path d="M27 42l7-24 6 5-9 22z"/>
-      <path d="M39 41l6-18 6 6-9 15z"/>
-      <path d="M14 40h34"/>
-    </svg>
-          <div><div class="collection-name">العود</div><div class="collection-count">29 منتجًا</div></div>
-        </a><a href="shop.html#oilbrand" class="collection reveal">
-          <svg viewBox="0 0 64 64" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M32 6v16"/>
-      <rect x="27" y="6" width="10" height="7" rx="1.5"/>
-      <path d="M24 22h16l-2 10a6 6 0 0 1-12 0l-2-10z"/>
-      <path d="M32 32v22"/>
-    </svg>
-          <div><div class="collection-name">أدهان العود</div><div class="collection-count">8 منتجًا</div></div>
-        </a><a href="shop.html#gift" class="collection reveal">
-          <svg viewBox="0 0 64 64" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="10" y="24" width="44" height="30" rx="1.5"/>
-      <path d="M10 34h44"/>
-      <path d="M32 24v30"/>
-      <path d="M18 24c0-7 5-14 14-14s14 7 14 14"/>
-    </svg>
-          <div><div class="collection-name">مجموعات وهدايا</div><div class="collection-count">1 منتجًا</div></div>
-        </a></div></div></section><section class="section sand"><div class="container story">
-      <div class="story-text reveal">
-        <div class="eyebrow">OUR STORY</div>
-        <h2>رحلة في عالم العطر والعود</h2>
-        <p>بدأت Limited Oud من شغف حقيقي بالعود الأصيل، وسعي دؤوب للوصول إلى أدق الخامات من غابات الهند وفيتنام وكمبوديا ولاوس، لنقدّم لكم تجربة فاخرة تليق بذوقكم.</p>
-        <p>كل قطعة عود وكل قطرة دهن تمرّ بعناية فائقة قبل أن تصل إليكم، لتحمل معها عبق الأصالة وفخامة التفاصيل.</p>
-        <a href="about.html" class="btn outline">اقرأ المزيد عنا</a>
-      </div>
-    </div></section><section class="section" id="notes"><div class="container">
-      <div class="eyebrow reveal">FRAGRANCE EXPERIENCE</div>
-      <h2 class="section-title reveal">رحلة العطر</h2>
-      <p class="section-sub reveal">كل عطر يُروى على ثلاث طبقات متتالية، تتكشف مع الوقت لتمنحك تجربة متكاملة.</p>
-      <div class="notes-wrap">
-        <div class="note-item reveal">
-          <div class="note-circle"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M10 30C8 16 18 8 32 8c0 14-8 24-22 22z"/>
-      <path d="M11 29 26 11"/>
-    </svg></div>
-          <div class="note-label">TOP NOTES</div>
-          <div class="note-title">الافتتاحية</div>
-          <p class="note-desc">أولى الانطباعات — نضارة تلامس الحواس فور الاستخدام.</p>
-        </div>
-        <div class="note-item reveal">
-          <div class="note-circle"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <circle cx="20" cy="20" r="4.5"/>
-      <path d="M20 4c4 0 6 3 6 7s-2 6-6 6-6-2-6-6 2-7 6-7z"/>
-      <path d="M20 36c4 0 6-3 6-7s-2-6-6-6-6 2-6 6 2 7 6 7z"/>
-      <path d="M4 20c0-4 3-6 7-6s6 2 6 6-2 6-6 6-7-2-7-6z"/>
-      <path d="M36 20c0 4-3 6-7 6s-6-2-6-6 2-6 6-6 7 2 7 6z"/>
-    </svg></div>
-          <div class="note-label">HEART NOTES</div>
-          <div class="note-title">قلب العطر</div>
-          <p class="note-desc">جوهر الرائحة، حيث تتكشف الشخصية الحقيقية للعطر.</p>
-        </div>
-        <div class="note-item reveal">
-          <div class="note-circle"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M20 6c6 9 10 14 10 19a10 10 0 0 1-20 0c0-5 4-10 10-19z"/>
-    </svg></div>
-          <div class="note-label">BASE NOTES</div>
-          <div class="note-title">القاعدة</div>
-          <p class="note-desc">الأثر الذي يبقى، ثبات دافئ يرافقك لساعات طويلة.</p>
-        </div>
-      </div>
-    </div></section><section class="section dark"><div class="container">
-      <div class="eyebrow reveal" style="color:var(--gold-soft)">WHY LIMITED OUD</div>
-      <h2 class="section-title reveal">لماذا Limited Oud</h2>
-      <div class="why-grid">
-        <div class="why-item reveal"><span class="seal"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M20 5 25 15 36 17 28 25 30 36 20 30 10 36 12 25 4 17 15 15z"/>
-    </svg></span><h4>جودة عالية</h4><p>خامات مختارة من أرقى غابات العود حول العالم.</p></div>
-        <div class="why-item reveal"><span class="seal"><svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M12 3 20 6v6c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V6z"/>
-      <path d="m9 12 2 2 4-4"/>
-    </svg></span><h4>عطور مختارة بعناية</h4><p>كل قطعة تمر بفحص دقيق قبل أن تصل إليك.</p></div>
-        <div class="why-item reveal"><span class="seal"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="3" y="13" width="19" height="14" rx="1.5"/>
-      <path d="M22 18h8l6 6v3h-14z"/>
-      <circle cx="12" cy="30" r="3"/><circle cx="29" cy="30" r="3"/>
-    </svg></span><h4>شحن داخل قطر</h4><p>توصيل مخصص لعملائنا داخل دولة قطر.</p></div>
-        <div class="why-item reveal"><span class="seal"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="7" y="14" width="26" height="20" rx="1.5"/>
-      <path d="M7 22h26"/><path d="M20 14v20"/>
-      <path d="M20 14c-3-6 2-9 4-6-2-3 3-6 4 0"/>
-    </svg></span><h4>تغليف فاخر</h4><p>تغليف يليق بفخامة المنتج وقيمة الهدية.</p></div>
-        <div class="why-item reveal"><span class="seal"><svg viewBox="0 0 40 40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M6 22v-3a14 14 0 0 1 28 0v3"/>
-      <rect x="4" y="22" width="7" height="10" rx="2"/>
-      <rect x="29" y="22" width="7" height="10" rx="2"/>
-      <path d="M36 32c0 4-4 6-9 6"/>
-    </svg></span><h4>خدمة عملاء</h4><p>فريق مخصص لمرافقتكم من الاختيار حتى الاستلام.</p></div>
-      </div>
-    </div></section><section class="section sand"><div class="container"><div class="eyebrow reveal">FAQ</div><h2 class="section-title reveal">أسئلة شائعة</h2><div class="faq reveal"><div class="faq-item">
-          <button class="faq-q"><span>ما هي مناطق التوصيل؟</span><svg viewBox="0 0 20 20" stroke-width="1.6" stroke-linecap="round">
-      <path d="M10 3v14M3 10h14"/>
-    </svg></button>
-          <div class="faq-a"><p>نوفر التوصيل داخل دولة قطر لجميع المناطق، مع إمكانية التوصيل السريع حسب المنطقة.</p></div>
-        </div><div class="faq-item">
-          <button class="faq-q"><span>ما هي طرق الدفع المتاحة؟</span><svg viewBox="0 0 20 20" stroke-width="1.6" stroke-linecap="round">
-      <path d="M10 3v14M3 10h14"/>
-    </svg></button>
-          <div class="faq-a"><p>الدفع عند الاستلام، أو التحويل البنكي، بالإضافة إلى وسائل الدفع الإلكتروني المتاحة قريبًا.</p></div>
-        </div><div class="faq-item">
-          <button class="faq-q"><span>هل يمكن استبدال المنتج؟</span><svg viewBox="0 0 20 20" stroke-width="1.6" stroke-linecap="round">
-      <path d="M10 3v14M3 10h14"/>
-    </svg></button>
-          <div class="faq-a"><p>نعم، يمكن استبدال المنتج خلال 3 أيام من الاستلام بشرط أن يكون بحالته الأصلية.</p></div>
-        </div><div class="faq-item">
-          <button class="faq-q"><span>كم تستغرق مدة التوصيل؟</span><svg viewBox="0 0 20 20" stroke-width="1.6" stroke-linecap="round">
-      <path d="M10 3v14M3 10h14"/>
-    </svg></button>
-          <div class="faq-a"><p>عادة ما يصل طلبكم خلال 1-3 أيام عمل داخل قطر.</p></div>
-        </div><div class="faq-item">
-          <button class="faq-q"><span>هل المنتجات أصلية؟</span><svg viewBox="0 0 20 20" stroke-width="1.6" stroke-linecap="round">
-      <path d="M10 3v14M3 10h14"/>
-    </svg></button>
-          <div class="faq-a"><p>جميع منتجاتنا مصدرها مباشر من الخامات الأصيلة، ونحن مرخصون من وزارة التجارة والصناعة.</p></div>
-        </div></div></div></section><footer class="site-footer">
+<footer class="site-footer">
   <div class="container footer-grid">
     <div class="footer-brand">
       <img src="assets/img/logo.png" alt="Limited Oud" class="logo-img" style="width:58px;height:58px">
