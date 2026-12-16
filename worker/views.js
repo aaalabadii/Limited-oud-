@@ -310,6 +310,7 @@ export function shopPage(ctx, products, { cat, q, sort }) {
   const { t, country } = ctx;
   let list = products.filter((p) => minPrice(p, country) != null);
   const total = list.length;
+  const countryList = list;
   if (cat) list = list.filter((p) => p.category === cat);
   if (q) {
     const needle = q.toLowerCase();
@@ -319,7 +320,8 @@ export function shopPage(ctx, products, { cat, q, sort }) {
   if (sort === "price-desc") list.sort((a, b) => minPrice(b, country) - minPrice(a, country));
   if (sort === "name") list.sort((a, b) => pName(a, t).localeCompare(pName(b, t), t.lang));
   const qs = (c) => { const u = new URLSearchParams(); if (c) u.set("cat", c); if (q) u.set("q", q); if (sort) u.set("sort", sort); const s = u.toString(); return "/shop" + (s ? "?" + s : ""); };
-  const chips = [["", t("cat_all")], ...CATEGORIES.map((c) => [c, t("cat_" + c)])]
+  const availCats = CATEGORIES.filter((c) => countryList.some((p) => p.category === c) || c === cat);
+  const chips = [["", t("cat_all")], ...availCats.map((c) => [c, t("cat_" + c)])]
     .map(([c, label]) => `<a class="chip" href="${qs(c)}"${(cat || "") === c ? ' aria-current="true"' : ""}>${label}</a>`).join("");
   const title = cat ? t("cat_" + cat) : t("shop_heading");
   const body = `
