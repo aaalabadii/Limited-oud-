@@ -181,6 +181,15 @@ function renderShop(products) {
   return fill(SHOP_TPL, { GRID: grid }).replace("</head>", bootScript(products) + "</head>");
 }
 
+// الرئيسية: قسم "مختارات من المتجر" من المنتجات المحفوظة (أول 12 + منتجات الكويت)
+function renderHome(tpl, products) {
+  const vis = products.filter(p => !p.hidden);
+  const picks = vis.slice(0, 12).concat(vis.slice(12).filter(p => kwPrices(p).length));
+  const cards = picks.map((p, i) => cardHtml(p, i, "").replace('class="card reveal"', 'class="card"')).join("\n");
+  const out = tpl.replace(/<!--FEATURED:START-->[\s\S]*?<!--FEATURED:END-->/, () => `<!--FEATURED:START-->\n${cards}\n<!--FEATURED:END-->`);
+  return out.replace("</head>", bootScript(products) + "</head>");
+}
+
 function renderProduct(p, products) {
   const sizes = p.sizes || [];
   const btns = sizes.map((s, i) =>
@@ -384,6 +393,14 @@ export default {
       if (path === "/shop.html" || path === "/shop") {
         const products = await store.listProducts();
         return new Response(renderShop(products), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" } });
+      }
+      if (path === "/" || path === "/index.html") {
+        const res = await env.ASSETS.fetch(new Request(url.origin + "/", { headers: req.headers }));
+        if (res.ok) {
+          const products = await store.listProducts();
+          const html = renderHome(await res.text(), products);
+          return new Response(html, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" } });
+        }
       }
       const pm = path.match(/^\/products\/([^/]+?)(?:\.html)?$/);
       if (pm) {

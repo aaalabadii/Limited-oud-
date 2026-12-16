@@ -44,13 +44,13 @@
   function showCountryPrompt() {
     if (getCountry()) return; // سبق واختار الزبون دولته
     var overlay = document.createElement("div");
-    overlay.setAttribute("style", "position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px");
+    overlay.setAttribute("style", "position:fixed;inset:0;background:rgba(3,20,22,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px");
     overlay.innerHTML =
-      '<div style="background:#fff;border-radius:12px;padding:28px 24px;max-width:340px;width:100%;text-align:center;font-family:inherit">' +
-      '<div style="font-size:18px;font-weight:700;margin-bottom:6px">من وين بتتسوقي؟</div>' +
-      '<div style="font-size:14px;color:#666;margin-bottom:20px">عشان نعرضلك الأسعار والتوصيل المناسب</div>' +
-      '<button data-country-choice="QA" style="display:block;width:100%;padding:12px;margin-bottom:10px;border-radius:8px;border:1px solid #ddd;background:#fafafa;font-size:15px;cursor:pointer">🇶🇦 قطر</button>' +
-      '<button data-country-choice="KW" style="display:block;width:100%;padding:12px;border-radius:8px;border:1px solid #ddd;background:#fafafa;font-size:15px;cursor:pointer">🇰🇼 الكويت</button>' +
+      '<div style="background:#f7f2ea;border-top:2px solid #d4b98a;padding:40px 30px 32px;max-width:380px;width:100%;text-align:center;font-family:inherit;box-shadow:0 30px 80px rgba(0,0,0,.35)"><div style="font-family:\'Cormorant Garamond\',serif;letter-spacing:5px;font-size:12px;color:#a98450;margin-bottom:14px">LIMITED OUD</div>' +
+      '<div style="font-family:Amiri,serif;font-size:28px;color:#062326;margin-bottom:8px">من وين بتتسوقي؟</div>' +
+      '<div style="font-size:13.5px;color:#6f685d;margin-bottom:26px;line-height:1.8">عشان نعرضلك الأسعار والتوصيل المناسب</div>' +
+      '<button data-country-choice="QA" style="display:block;width:100%;padding:15px;margin-bottom:10px;border:1px solid rgba(6,35,38,.18);background:transparent;color:#062326;font-size:15px;cursor:pointer">🇶🇦 قطر</button>' +
+      '<button data-country-choice="KW" style="display:block;width:100%;padding:15px;border:1px solid rgba(6,35,38,.18);background:transparent;color:#062326;font-size:15px;cursor:pointer">🇰🇼 الكويت</button>' +
       "</div>";
     document.body.appendChild(overlay);
     overlay.addEventListener("click", function (e) {
