@@ -190,7 +190,7 @@ function renderHome(tpl, products) {
   return out.replace("</head>", bootScript(products) + "</head>");
 }
 
-function renderProduct(p, products) {
+function renderProduct(p, products, origin = "") {
   const sizes = p.sizes || [];
   const btns = sizes.map((s, i) =>
     `<button class="size-opt${i === 0 ? " active" : ""}" data-size="${esc(s.label)}" data-price="${fmt(s.qa)}"${s.kw ? ` data-price-kw="${fmt(s.kw)}"` : ""}>${esc(s.label || "—")}</button>`).join("");
@@ -202,6 +202,7 @@ function renderProduct(p, products) {
     IMG: esc(imgSrc(p, "../")), PRICE: `${fmt(sizes[0] ? sizes[0].qa : 0)} ر.ق`, SIZES: btns,
     SIZEHIDE: sizes.length === 1 && !sizes[0].label ? ' style="display:none"' : "",
     DESC: desc, RELATED: related,
+    OGIMG: esc(origin + (p.image ? (p.image.startsWith("/") ? p.image : "/" + p.image) : "/assets/img/og-image.jpg")),
   }).replace("</head>", bootScript(products) + "</head>");
 }
 
@@ -407,7 +408,7 @@ export default {
         const products = await store.listProducts();
         const p = products.find(x => x.slug === decodeURIComponent(pm[1]));
         if (!p || p.hidden) return Response.redirect(url.origin + "/shop.html", 302);
-        return new Response(renderProduct(p, products), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" } });
+        return new Response(renderProduct(p, products, url.origin), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" } });
       }
     } catch (e) {
       console.error(e);
