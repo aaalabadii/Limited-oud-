@@ -390,3 +390,12 @@ input,select,textarea{font-family:inherit}
 #collections .collection-name{font-size:16px}
 #collections .collection-count{font-size:10.5px;margin-top:2px}
 @media(max-width:560px){#collections .grid.cols-4{gap:10px}#collections .collection{aspect-ratio:16/9;padding:10px}}
+
+/* أيقونات: خط بدل تعبئة سوداء + حجم ثابت داخل الأزرار */
+svg{fill:none;stroke:currentColor}
+.nav-toggle svg{width:24px;height:24px;color:var(--ink)}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.hero-bottle svg{width:100%;height:auto;color:var(--gold-soft)}
+/* الجوال: زر البحث والحساب ما إلهم وظيفة وبيدفشوا الهيدر برا الشاشة */
+.header-icons > button:not(.lang-switch){display:none}
+html,body{overflow-x:clip}
